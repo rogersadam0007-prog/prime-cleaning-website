@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="150" viewBox="0 0 400 150" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Vibrant gradient for main elements -->
+    <linearGradient id="vibrantGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#06b6d4;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Green accent for cleaning elements -->
+    <linearGradient id="greenAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06d6a0;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Shadow effect -->
+    <filter id="dropShadow">
+      <feDropShadow dx="2" dy="4" stdDeviation="3" flood-color="#000000" flood-opacity="0.2"/>
+    </filter>
+    
+    <!-- Glow effect -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/> 
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background with subtle pattern -->
+  <rect width="400" height="150" fill="white"/>
+  
+  <!-- Modern cleaning icon - house with sparkles -->
+  <g transform="translate(30,20)">
+    <!-- House shape -->
+    <path d="M20 45 L35 30 L50 45 L50 65 L20 65 Z" fill="url(#vibrantGradient)" filter="url(#dropShadow)"/>
+    <path d="M25 45 L35 35 L45 45 L45 60 L25 60 Z" fill="white" opacity="0.3"/>
+    
+    <!-- Sparkles around house -->
+    <g fill="url(#greenAccent)" filter="url(#glow)">
+      <circle cx="15" cy="25" r="3"/>
+      <circle cx="55" cy="30" r="2.5"/>
+      <circle cx="10" cy="50" r="2"/>
+      <circle cx="60" cy="55" r="3"/>
+      <path d="M35 15 L36 20 L41 20 L37 23 L38 28 L35 25 L32 28 L33 23 L29 20 L34 20 Z" opacity="0.8"/>
+    </g>
+  </g>
+  
+  <!-- Dynamic "PRIME" text -->
+  <text x="110" y="55" font-family="Arial, sans-serif" font-size="36" font-weight="900" 
+        fill="url(#vibrantGradient)" filter="url(#dropShadow)">
+    PRIME
+  </text>
+  
+  <!-- Stylized "CLEANING GROUP" -->
+  <text x="110" y="80" font-family="Arial, sans-serif" font-size="18" font-weight="600" 
+        fill="url(#greenAccent)" letter-spacing="2px">
+    CLEANING GROUP
+  </text>
+  
+  <!-- Modern tagline with icon -->
+  <g transform="translate(110,95)">
+    <circle cx="8" cy="8" r="6" fill="url(#greenAccent)" opacity="0.3"/>
+    <path d="M8 4 L9 7 L12 7 L10 9 L11 12 L8 10 L5 12 L6 9 L4 7 L7 7 Z" fill="url(#greenAccent)"/>
+    <text x="20" y="12" font-family="Arial, sans-serif" font-size="12" font-weight="500" 
+          fill="#64748b">Sparkle • Shine • Satisfaction</text>
+  </g>
+  
+  <!-- Decorative cleaning bubbles -->
+  <g opacity="0.6">
+    <circle cx="350" cy="40" r="8" fill="url(#greenAccent)" opacity="0.4"/>
+    <circle cx="365" cy="25" r="5" fill="url(#vibrantGradient)" opacity="0.3"/>
+    <circle cx="375" cy="45" r="6" fill="url(#greenAccent)" opacity="0.5"/>
+    <circle cx="320" cy="30" r="4" fill="url(#vibrantGradient)" opacity="0.4"/>
+  </g>
+  
+  <!-- Modern accent line -->
+  <rect x="110" y="110" width="200" height="3" fill="url(#vibrantGradient)" opacity="0.7" rx="1.5"/>
+</svg>

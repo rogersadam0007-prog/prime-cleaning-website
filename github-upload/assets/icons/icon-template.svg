@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Vibrant gradient for main elements -->
+    <linearGradient id="vibrantGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#06b6d4;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Green accent for cleaning elements -->
+    <linearGradient id="greenAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06d6a0;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Shadow effect -->
+    <filter id="dropShadow">
+      <feDropShadow dx="4" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.2"/>
+    </filter>
+    
+    <!-- Glow effect -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/> 
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background circle with gradient -->
+  <circle cx="256" cy="256" r="240" fill="url(#vibrantGradient)" filter="url(#dropShadow)"/>
+  
+  <!-- Inner glow circle -->
+  <circle cx="256" cy="256" r="220" fill="white" opacity="0.1"/>
+  
+  <!-- Central cleaning icon - house with sparkles -->
+  <g transform="translate(256,200)">
+    <!-- Modern house shape -->
+    <path d="M-60 60 L0 0 L60 60 L60 120 L40 120 L40 80 L20 80 L20 120 L-20 120 L-20 80 L-40 80 L-40 120 L-60 120 Z" 
+          fill="white" opacity="0.95" filter="url(#glow)"/>
+    <!-- Roof accent -->
+    <path d="M-70 60 L0 -10 L70 60 L60 60 L0 0 L-60 60 Z" fill="white" opacity="0.8"/>
+  </g>
+  
+  <!-- Decorative sparkles around icon -->
+  <g fill="white" opacity="0.9" filter="url(#glow)">
+    <circle cx="150" cy="150" r="8"/>
+    <circle cx="362" cy="170" r="6"/>
+    <circle cx="130" cy="280" r="7"/>
+    <circle cx="382" cy="300" r="8"/>
+    <!-- Star sparkles -->
+    <path d="M180 100 L185 115 L200 115 L188 125 L193 140 L180 130 L167 140 L172 125 L160 115 L175 115 Z"/>
+    <path d="M340 110 L343 120 L353 120 L345 127 L348 137 L340 132 L332 137 L335 127 L327 120 L337 120 Z"/>
+  </g>
+  
+  <!-- "P" letter overlay for app recognition -->
+  <text x="256" y="420" font-family="Arial, sans-serif" font-size="120" font-weight="900" 
+        fill="white" text-anchor="middle" opacity="0.8" filter="url(#dropShadow)">
+    P
+  </text>
+</svg>
